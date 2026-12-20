@@ -56,4 +56,4 @@ TaskBuddy/
 ```
 
 # Live Link :-
-[TaskBuddy Live Link](https://pritha19-hp.github.io/TaskBuddy/)
+Github Link :- https://pritha19-hp.github.io/TaskBuddy/
